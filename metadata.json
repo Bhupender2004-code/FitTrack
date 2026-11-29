@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack",
+  "description": "Material 3 personal fitness tracking app with step counting, workout logging, calorie tracking, goal setting, and interactive progress charts stored locally in SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

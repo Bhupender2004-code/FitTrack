@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="app_tagline">Move mindfully, track every stride</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_workouts">Workouts</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_goals">Goals</string>
+    <string name="cd_profile">Open profile and settings</string>
+    <string name="cd_add_activity">Log new activity</string>
+    <string name="cd_back">Navigate back</string>
+</resources>
