@@ -11,6 +11,14 @@
 
 ---
 
+## Screenshots
+
+| Home Dashboard | Workouts History | Progress Analytics |
+| :---: | :---: | :---: |
+| <img src="screenshot/home_dashboard.jpeg" alt="FitTrack Home Dashboard" width="240" /> | <img src="screenshot/workouts_history.jpeg" alt="FitTrack Workouts History" width="240" /> | <img src="screenshot/progress_analytics.jpeg" alt="FitTrack Progress Analytics" width="240" /> |
+
+---
+
 ## Key Features
 
 - **Home Dashboard**
