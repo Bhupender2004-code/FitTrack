@@ -35,6 +35,7 @@ import androidx.compose.material.icons.rounded.DeveloperMode
 import androidx.compose.material.icons.rounded.Flag
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Link
+import androidx.compose.material.icons.rounded.NewReleases
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Sensors
 import androidx.compose.material.icons.rounded.Storage
@@ -87,6 +88,7 @@ import com.example.ui.viewmodel.ProfileViewModel
 
 private const val DEV_NAME = "Bhupender Singh"
 private const val DEV_GITHUB_URL = "https://github.com/Bhupender2004-code"
+private const val DEV_RELEASES_URL = "https://github.com/Bhupender2004-code/FitTrack"
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
@@ -485,6 +487,39 @@ fun ProfileScreen(
                             Icon(
                                 imageVector = Icons.AutoMirrored.Rounded.OpenInNew,
                                 contentDescription = "Open GitHub source",
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(18.dp)
+                            )
+                        }
+
+                        HorizontalDivider()
+
+                        // Source & New Releases
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(12.dp))
+                                .clickable { uriHandler.openUri(DEV_RELEASES_URL) }
+                                .padding(vertical = 4.dp)
+                                .testTag("dev_releases_link"),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Row(modifier = Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
+                                Icon(Icons.Rounded.NewReleases, contentDescription = null, tint = MaterialTheme.colorScheme.tertiary)
+                                Spacer(modifier = Modifier.width(12.dp))
+                                Column {
+                                    Text("Source & New Releases", style = MaterialTheme.typography.bodyLarge)
+                                    Text(
+                                        text = DEV_RELEASES_URL,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.primary
+                                    )
+                                }
+                            }
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Rounded.OpenInNew,
+                                contentDescription = "Open FitTrack releases repository",
                                 tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.size(18.dp)
                             )
